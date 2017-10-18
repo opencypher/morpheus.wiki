@@ -15,4 +15,5 @@
    - Go to the Interpreter (`anonymous` -> `Interpreter`) settings
    - Find the `spark` interpreter and click on `edit` 
    - In the `Dependencies` section, add the path to the CAPS jar file
+   - Set the `zeppelin.spark.useHiveContext` setting to `false`
    - Click on `save`
