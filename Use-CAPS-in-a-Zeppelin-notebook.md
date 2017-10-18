@@ -9,6 +9,8 @@
 
 1. In Zeppelin click on `Notebook` -> `Import Note` and import the following [Note](https://gist.githubusercontent.com/pstutz/44b3990c6adc3f9966b5a603ede59b5d/raw/04c0cd9726c3348bbb0d1081553be9cc794976f3/zeppelin-notebook.json)
 
+1. You should see a note called `Cypher for Apache Spark Example` in the list of notes. Click it to open the CAPS demo.
+
 1. Add CAPS as an interpreter dependency
    - Go to the Interpreter (`anonymous` -> `Interpreter`) settings
    - Find the `spark` interpreter and click on `edit` 
