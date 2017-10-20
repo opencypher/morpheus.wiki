@@ -1,7 +1,7 @@
 ### This tutorial describes how to set up CAPS within a Zeppelin notebook
 
 #### Setup
-1. Download the CAPS jar from **TODO**
+1. Build [CAPS](https://github.com/opencypher/cypher-for-apache-spark) locally using `mvn clean install`
 
 1. Follow the Zeppelin 0.7.3. [Quick Start](https://zeppelin.apache.org/docs/0.7.3/install/install.html) instructions. Note: The graph visualisations require version 0.8.0-SNAPSHOT, which you would have to build manually
 
