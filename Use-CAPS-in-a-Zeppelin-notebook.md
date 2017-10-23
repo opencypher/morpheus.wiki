@@ -18,4 +18,4 @@
    - Set the `zeppelin.spark.useHiveContext` setting to `false`
    - Click on `save`
 
-1. Import the `import org.opencypher.caps.api.util.ZeppelinSupport._` package to include the Zeppelin specific functions 
+1. Import the `org.opencypher.caps.api.util.ZeppelinSupport._` package to include the Zeppelin specific functions 
