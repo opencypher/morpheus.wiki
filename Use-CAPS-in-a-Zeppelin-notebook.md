@@ -7,7 +7,7 @@
 
 1. Ensure that the Zeppelin server is running (`$ZEPPELIN_HOME/bin/zeppelin.sh`) and head to [http://localhost:8080](http://localhost:8080)
 
-1. In Zeppelin click on `Notebook` -> `Import Note` and import the following [Note]https://gist.githubusercontent.com/DarthMax/e1997a639eb94896a84c7689621ceef1/raw/6df3e76040806e1413ca8f10d3f57de0a7553bde/zeppelin-notebook.json)
+1. In Zeppelin click on `Notebook` -> `Import Note` and import the following [Note](https://gist.githubusercontent.com/DarthMax/e1997a639eb94896a84c7689621ceef1/raw/6df3e76040806e1413ca8f10d3f57de0a7553bde/zeppelin-notebook.json)
 
 1. You should see a note called `Cypher for Apache Spark Example` in the list of notes. Click it to open the CAPS demo.
 
