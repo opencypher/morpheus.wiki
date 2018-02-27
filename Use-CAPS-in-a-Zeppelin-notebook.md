@@ -12,3 +12,6 @@
 1. You should see a note called `Cypher for Apache Spark Example` in the list of notes. Click it to open the CAPS demo.
 
 1. This note imports the CAPS package and makes it available inside Zeppelin's Spark environment. It then demonstrates the basic usage of CAPS and it's Zeppelin integration
+
+Below you see a screenshot of running a Cypher query with CAPS running in a Zeppelin notebook:
+![CAPS Zeppelin Screenshot](https://raw.githubusercontent.com/opencypher/cypher-for-apache-spark/290dc8fcc6538ddb6160f0f194a77eb084d46fb7/doc/images/zeppelin_screenshot.png)
