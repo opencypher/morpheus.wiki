@@ -3,7 +3,7 @@
 #### Setup
 1. Install [CAPS](https://github.com/opencypher/cypher-for-apache-spark) into your local maven repository using `mvn clean install`
 
-1. Follow the Zeppelin 0.7.3. [Quick Start](https://zeppelin.apache.org/docs/0.7.3/install/install.html) instructions. Note: The graph visualisations require version 0.8.0-SNAPSHOT, which you would have to build manually
+1. Follow the Zeppelin 0.7.3. [Quick Start](https://zeppelin.apache.org/docs/0.7.3/install/install.html) instructions. Note: The graph visualisations require version 0.8.0-rc1, which you would have to build manually.
 
 1. Ensure that the Zeppelin server is running (`$ZEPPELIN_HOME/bin/zeppelin.sh`) and head to [http://localhost:8080](http://localhost:8080)
 
