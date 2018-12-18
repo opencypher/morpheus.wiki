@@ -9,7 +9,7 @@ This tutorial describes how to set up CAPS within a Zeppelin notebook
 
   ```
   %spark.dep
-  z.load("org.opencypher:spark-cypher:0.2.0")
+  z.load("org.opencypher:spark-cypher:0.2.3")
   ```
 
 3. To use the Zeppelin specific methods add the following import statement
